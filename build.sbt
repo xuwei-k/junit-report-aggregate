@@ -1,6 +1,6 @@
 import sbtrelease.ReleasePlugin.autoImport.ReleaseTransformations._
 
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 
 enablePlugins(SbtPlugin, ScriptedPlugin)
 name := "junit-report-aggregate"
